@@ -3,6 +3,7 @@ name: Build, Test, and Deploy to Azure
 on:
   push:
     branches: [ "main", "master" ]
+  workflow_dispatch:
 
 env:
   AZURE_WEBAPP_NAME: 'enterprise-api-vinodh'
@@ -29,10 +30,9 @@ jobs:
 
       - name: Run xUnit tests
         run: dotnet test --configuration Release --no-build --verbosity normal
-	
+
       - name: Publish API
         run: dotnet publish EnterpriseApiDemo.csproj --configuration Release --no-build --output ./publish
-
 
       - name: Deploy to Azure App Service
         uses: azure/webapps-deploy@v3
