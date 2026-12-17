@@ -29,9 +29,10 @@ jobs:
 
       - name: Run xUnit tests
         run: dotnet test --configuration Release --no-build --verbosity normal
-
+	
       - name: Publish API
-        run: dotnet publish EnterpriseApiDemo/EnterpriseApiDemo.csproj --configuration Release --no-build --output ./publish
+        run: dotnet publish EnterpriseApiDemo.csproj --configuration Release --no-build --output ./publish
+
 
       - name: Deploy to Azure App Service
         uses: azure/webapps-deploy@v3

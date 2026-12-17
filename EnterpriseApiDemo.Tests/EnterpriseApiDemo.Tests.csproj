@@ -16,7 +16,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\EnterpriseApiDemo\EnterpriseApiDemo.csproj" />
+    <ProjectReference Include="..\EnterpriseApiDemo.csproj" />
   </ItemGroup>
 
   <ItemGroup>
